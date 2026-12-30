@@ -1,0 +1,337 @@
+
+/* NAVIGATION */
+
+.hotel-navbar {
+  position: relative;
+  z-index: 100;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  min-height: 100px;
+  padding: 12px clamp(20px, 5vw, 80px);
+
+  background: #100D0D;
+  border-bottom: 1px solid #D4AF3740;
+}
+
+.navbar-brand {
+  flex-shrink: 0;
+}
+
+.navbar-brand img {
+  width: 145px;
+  height: auto;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2vw, 32px);
+}
+
+.navbar-link {
+  position: relative;
+
+  padding: 10px 0;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  color: #F5E9D2;
+
+  transition: color 0.3s;
+}
+
+.navbar-link:hover,
+.navbar-link.active {
+  color: #D4AF37;
+}
+
+.navbar-link::after {
+  content: '';
+
+  position: absolute;
+  bottom: 0;
+  left: 0;
+
+  width: 0;
+  height: 1px;
+
+  background: #D4AF37;
+
+  transition: width 0.3s;
+}
+
+.navbar-link:hover::after,
+.navbar-link.active::after {
+  width: 100%;
+}
+
+.navbar-book-button {
+  padding: 12px 20px;
+
+  border: 1px solid #D4AF37;
+
+  color: #D4AF37;
+
+  font-size: 12px;
+  white-space: nowrap;
+
+  transition: background 0.3s, color 0.3s;
+}
+
+.navbar-book-button:hover {
+  background: #D4AF37;
+  color: #100D0D;
+}
+
+.mobile-menu-button {
+  display: none;
+
+  background: transparent;
+  border: none;
+
+  color: #D4AF37;
+  padding: 8px;
+}
+
+/* WEBSITE LAYOUT */
+
+.customer-layout {
+  display: flex;
+  flex-direction: column;
+
+  min-height: 100vh;
+}
+
+.customer-content {
+  flex: 1;
+  min-width: 0;
+}
+
+/* FOOTER */
+
+.hotel-footer {
+  background: #0A0808;
+  border-top: 1px solid #D4AF3740;
+
+  padding: 60px clamp(20px, 5vw, 80px) 20px;
+}
+
+.footer-grid {
+  display: grid;
+
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+
+  gap: 40px;
+
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.footer-brand img {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.footer-brand p,
+.footer-column p {
+  color: #F5E9D299;
+
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.footer-column h3 {
+  color: #D4AF37;
+
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+
+.footer-column a {
+  color: #F5E9D2B3;
+
+  font-size: 13px;
+
+  transition: color 0.3s;
+}
+
+.footer-column a:hover {
+  color: #D4AF37;
+}
+
+.footer-bottom {
+  border-top: 1px solid #D4AF3725;
+
+  margin-top: 40px;
+  padding-top: 20px;
+
+  text-align: center;
+  color: #F5E9D280;
+
+  font-size: 12px;
+}
+
+/* CHAPTER PAGES */
+
+.chapter-page {
+  min-height: 70vh;
+  min-height: 70svh;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 70px 24px;
+
+  text-align: center;
+
+  background: radial-gradient(
+    ellipse at center,
+    #302019,
+    #100D0D 75%
+  );
+}
+
+.chapter-number {
+  color: #D4AF37;
+
+  letter-spacing: 5px;
+  font-size: 12px;
+
+  margin-bottom: 25px;
+}
+
+.chapter-title {
+  font-size: clamp(32px, 6vw, 76px);
+
+  font-weight: 500;
+  line-height: 1.2;
+
+  margin: 0;
+}
+
+.chapter-divider {
+  width: 100px;
+  height: 1px;
+
+  background: #D4AF37;
+
+  margin: 30px auto;
+}
+
+.chapter-description {
+  max-width: 650px;
+
+  color: #F5E9D2B3;
+
+  font-size: clamp(14px, 2vw, 18px);
+  line-height: 1.8;
+}
+
+.chapter-button {
+  display: inline-block;
+
+  margin-top: 30px;
+  padding: 15px 30px;
+
+  border: 1px solid #D4AF37;
+
+  color: #D4AF37;
+
+  transition: background 0.3s, color 0.3s;
+}
+
+.chapter-button:hover {
+  background: #D4AF37;
+  color: #100D0D;
+}
+
+/* TABLETS AND MOBILE */
+
+@media (max-width: 1000px) {
+  .hotel-navbar {
+    min-height: 80px;
+  }
+
+  .navbar-brand img {
+    width: 115px;
+  }
+
+  .mobile-menu-button {
+    display: block;
+  }
+
+  .navbar-links {
+    display: none;
+
+    position: absolute;
+
+    top: 100%;
+    left: 0;
+    right: 0;
+
+    flex-direction: column;
+    align-items: stretch;
+
+    gap: 0;
+
+    padding: 20px 25px;
+
+    background: #100D0D;
+
+    border-bottom: 1px solid #D4AF37;
+
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+
+  .navbar-links.menu-open {
+    display: flex;
+  }
+
+  .navbar-link {
+    padding: 16px 0;
+  }
+
+  .navbar-book-button {
+    margin-top: 15px;
+    text-align: center;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .hotel-footer {
+    padding-top: 40px;
+  }
+
+  .chapter-page {
+    padding: 50px 20px;
+  }
+
+  .chapter-number {
+    letter-spacing: 3px;
+  }
+}

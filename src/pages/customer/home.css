@@ -1,0 +1,634 @@
+
+.act-home {
+  --act-gold: #D4AF37;
+  --act-ivory: #F5E9D2;
+  --act-dark: #100D0D;
+  --act-muted: #BDB0A1;
+
+  background: var(--act-dark);
+  color: var(--act-ivory);
+  width: 100%;
+  overflow: hidden;
+}
+
+/* HERO SECTION */
+
+.act-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  min-height: 85vh;
+  min-height: 85svh;
+  padding: 80px 7%;
+  isolation: isolate;
+}
+
+.act-hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+}
+
+.act-hero-shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background: linear-gradient(
+    90deg,
+    transparent 15%,
+    rgba(16, 13, 13, 0.15) 40%,
+    rgba(16, 13, 13, 0.8) 70%,
+    rgba(16, 13, 13, 0.96) 100%
+  );
+}
+
+.act-hero-content {
+  width: 100%;
+  max-width: 600px;
+}
+
+.act-eyebrow {
+  color: var(--act-gold);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  line-height: 1.8;
+  margin: 0 0 22px;
+}
+
+.act-hero h1 {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: clamp(42px, 5vw, 80px);
+  font-weight: 500;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.act-hero h1 span,
+.act-intro-content h2 span {
+  display: block;
+  color: var(--act-gold);
+}
+
+.act-hero-description {
+  font-size: clamp(14px, 1.4vw, 17px);
+  line-height: 1.9;
+  color: var(--act-muted);
+  max-width: 490px;
+  margin: 30px 0;
+}
+
+/* BUTTONS */
+
+.act-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.act-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 48px;
+  padding: 15px 28px;
+  border: 1px solid var(--act-gold);
+
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-align: center;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.act-btn-gold {
+  background: var(--act-gold);
+  color: var(--act-dark);
+}
+
+.act-btn-gold:hover {
+  background: #E8CA66;
+}
+
+.act-btn-outline {
+  background: transparent;
+  color: var(--act-gold);
+}
+
+.act-btn-outline:hover {
+  background: var(--act-gold);
+  color: var(--act-dark);
+}
+
+.act-text-link {
+  display: inline-block;
+  color: var(--act-gold);
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: 15px;
+  transition: color 0.3s;
+}
+
+.act-text-link:hover {
+  color: #FFF0B3;
+}
+
+/* GENERAL SECTION STYLING */
+
+.act-section {
+  width: 100%;
+  padding: 100px clamp(20px, 7vw, 120px);
+}
+
+.act-section h2,
+.act-reserve h2 {
+  font-size: clamp(30px, 4vw, 52px);
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.act-section-heading {
+  max-width: 750px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.act-section-heading > p:not(.act-eyebrow) {
+  color: var(--act-muted);
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.act-gold-line {
+  width: 80px;
+  height: 1px;
+  background: var(--act-gold);
+  margin: 25px 0;
+}
+
+.act-section-heading .act-gold-line {
+  margin: 25px auto;
+}
+
+/* HOTEL INTRODUCTION */
+
+.act-introduction {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(35px, 6vw, 100px);
+  max-width: 1800px;
+  margin: auto;
+}
+
+.act-intro-image {
+  position: relative;
+  min-width: 0;
+}
+
+.act-intro-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.act-image-frame {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  right: -15px;
+  bottom: -15px;
+  border: 1px solid #D4AF3770;
+  pointer-events: none;
+}
+
+.act-intro-content {
+  min-width: 0;
+}
+
+.act-intro-content > p:not(.act-eyebrow) {
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--act-muted);
+  margin: 20px 0;
+}
+
+/* ACCOMMODATION */
+
+.act-accommodation {
+  background: #170F0F;
+  border-top: 1px solid #D4AF3725;
+  border-bottom: 1px solid #D4AF3725;
+}
+
+.act-room-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1500px;
+  margin: auto;
+}
+
+.act-room-card {
+  background: #100D0D;
+  border: 1px solid #D4AF3735;
+  overflow: hidden;
+}
+
+.act-room-image {
+  overflow: hidden;
+}
+
+.act-room-image img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.act-room-card:hover .act-room-image img {
+  transform: scale(1.05);
+}
+
+.act-room-content {
+  padding: 30px 25px;
+}
+
+.act-room-content h3 {
+  font-size: clamp(21px, 2vw, 29px);
+  font-weight: 500;
+  color: var(--act-gold);
+  margin: 0 0 15px;
+}
+
+.act-room-content p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--act-muted);
+}
+
+.act-centered-action {
+  display: flex;
+  justify-content: center;
+  margin-top: 45px;
+}
+
+/* CINEMA HERITAGE */
+
+.act-heritage {
+  background: radial-gradient(
+    ellipse at center,
+    #2C1519,
+    #100D0D 80%
+  );
+}
+
+.act-heritage-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1500px;
+  margin: auto;
+}
+
+.act-portrait {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #D4AF3745;
+}
+
+.act-portrait img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: left center;
+  transition: transform 0.7s ease;
+}
+
+.act-portrait:hover img {
+  transform: scale(1.04);
+}
+
+.act-portrait-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  padding: 50px 25px 25px;
+
+  background: linear-gradient(
+    transparent,
+    rgba(0, 0, 0, 0.9)
+  );
+}
+
+.act-portrait-caption h3 {
+  font-size: clamp(20px, 3vw, 32px);
+  color: var(--act-gold);
+  font-weight: 500;
+  margin: 0 0 8px;
+}
+
+.act-portrait-caption p {
+  display: inline-block;
+  font-size: 15px;
+  color: var(--act-ivory);
+  margin: 0;
+}
+
+.act-artwork-note {
+  color: var(--act-muted);
+  text-align: center;
+  font-size: 11px;
+  margin-top: 20px;
+}
+
+/* ENTERTAINMENT */
+
+.act-experience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1500px;
+  margin: auto;
+}
+
+.act-experience-card {
+  position: relative;
+  display: block;
+  min-height: 380px;
+  overflow: hidden;
+  border: 1px solid #D4AF3735;
+  isolation: isolate;
+}
+
+.act-experience-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  transition: transform 0.7s ease;
+}
+
+.act-experience-card:hover img {
+  transform: scale(1.05);
+}
+
+.act-experience-card::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background: linear-gradient(
+    transparent 10%,
+    rgba(0, 0, 0, 0.92) 100%
+  );
+}
+
+.act-experience-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  min-height: 380px;
+  padding: 30px;
+}
+
+.act-experience-content h3 {
+  font-size: clamp(25px, 3vw, 37px);
+  color: var(--act-gold);
+  margin: 0 0 14px;
+}
+
+.act-experience-content p {
+  font-size: 13px;
+  color: var(--act-ivory);
+  line-height: 1.8;
+  margin: 0 0 20px;
+}
+
+.act-experience-content span {
+  color: var(--act-gold);
+  font-size: 12px;
+}
+
+/* RESERVATION SECTION */
+
+.act-reserve {
+  padding: 90px 25px;
+  text-align: center;
+
+  background: radial-gradient(
+    ellipse at center,
+    #4A1020,
+    #20090D 65%,
+    #100D0D
+  );
+
+  border-top: 1px solid #D4AF3745;
+}
+
+.act-reserve > p:not(.act-eyebrow) {
+  color: var(--act-muted);
+  margin: 25px 0;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.act-reserve .act-btn {
+  margin-top: 12px;
+}
+
+/* TABLETS */
+
+@media (max-width: 1024px) {
+  .act-section {
+    padding: 75px 5%;
+  }
+
+  .act-hero-content {
+    max-width: 440px;
+  }
+
+  .act-introduction {
+    gap: 45px;
+  }
+
+  .act-room-grid {
+    gap: 16px;
+  }
+
+  .act-room-content {
+    padding: 23px 19px;
+  }
+}
+
+/* MOBILE DEVICES */
+
+@media (max-width: 768px) {
+  .act-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+
+    min-height: auto;
+    padding: 0;
+  }
+
+  .act-hero-image {
+    position: relative;
+    inset: auto;
+
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+
+    object-fit: cover;
+    object-position: left center;
+  }
+
+  .act-hero-shade {
+    display: none;
+  }
+
+  .act-hero-content {
+    width: 100%;
+    max-width: none;
+
+    padding: 40px 24px 55px;
+    text-align: center;
+
+    background: radial-gradient(
+      ellipse at top,
+      #30191A,
+      #100D0D 80%
+    );
+  }
+
+  .act-hero h1 {
+    font-size: clamp(35px, 8vw, 55px);
+  }
+
+  .act-hero-description {
+    margin: 25px auto;
+  }
+
+  .act-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .act-actions {
+    justify-content: center;
+  }
+
+  .act-section {
+    padding: 60px 24px;
+  }
+
+  .act-introduction {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .act-image-frame {
+    display: none;
+  }
+
+  .act-intro-content {
+    text-align: center;
+  }
+
+  .act-intro-content .act-gold-line {
+    margin: 25px auto;
+  }
+
+  .act-room-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .act-heritage-grid,
+  .act-experience-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .act-experience-card,
+  .act-experience-content {
+    min-height: 300px;
+  }
+
+  .act-reserve {
+    padding: 65px 20px;
+  }
+}
+
+/* SMALL MOBILE DEVICES */
+
+@media (max-width: 540px) {
+  .act-section {
+    padding: 50px 18px;
+  }
+
+  .act-section-heading {
+    margin-bottom: 30px;
+  }
+
+  .act-room-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .act-room-image img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .act-actions {
+    flex-direction: column;
+  }
+
+  .act-actions .act-btn {
+    width: 100%;
+  }
+
+  .act-portrait-caption {
+    padding: 40px 18px 18px;
+  }
+
+  .act-experience-content {
+    padding: 24px;
+  }
+}
+
+/* ACCESSIBLE HOMEPAGE EFFECTS */
+
+@media (prefers-reduced-motion: reduce) {
+  .act-home *,
+  .act-home *::before,
+  .act-home *::after {
+    transition: none;
+  }
+
+  .act-room-card:hover img,
+  .act-portrait:hover img,
+  .act-experience-card:hover img {
+    transform: none;
+  }
+}

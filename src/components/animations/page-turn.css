@@ -1,0 +1,120 @@
+
+/* =====================================
+   ACT ONE 3D SCREENPLAY TRANSITION
+   ===================================== */
+
+.script-3d-website {
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+
+  isolation: isolate;
+}
+
+/* Current website page */
+
+.script-3d-current {
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Full-screen WebGL overlay */
+
+.script-3d-overlay {
+  position: fixed;
+
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: 9000;
+
+  overflow: hidden;
+
+  visibility: hidden;
+
+  pointer-events: none;
+  touch-action: none;
+
+  background: transparent;
+
+  --paper-shadow: 100%;
+  --shadow-opacity: 0;
+}
+
+/* Active transition */
+
+.script-3d-overlay.script-3d-active {
+  visibility: visible;
+
+  pointer-events: auto;
+}
+
+/* Shadow cast by the moving paper */
+
+.script-3d-overlay::before {
+  content: '';
+
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 0;
+
+  pointer-events: none;
+
+  background: linear-gradient(
+    90deg,
+    transparent calc(var(--paper-shadow) - 140px),
+    rgba(0, 0, 0, 0.8) var(--paper-shadow),
+    transparent calc(var(--paper-shadow) + 180px)
+  );
+
+  opacity: var(--shadow-opacity);
+}
+
+/* Three.js rendering surface */
+
+.script-3d-overlay canvas {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 1;
+
+  display: block;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  max-width: none;
+
+  image-rendering: auto;
+
+  pointer-events: none;
+}
+
+/* Tablet and mobile */
+
+@media (max-width: 768px) {
+  .script-3d-website,
+  .script-3d-current {
+    min-height: 100svh;
+  }
+
+  .script-3d-overlay::before {
+    background: linear-gradient(
+      90deg,
+      transparent calc(var(--paper-shadow) - 60px),
+      rgba(0, 0, 0, 0.75) var(--paper-shadow),
+      transparent calc(var(--paper-shadow) + 90px)
+    );
+  }
+}
