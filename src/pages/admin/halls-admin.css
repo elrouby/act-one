@@ -1,0 +1,35 @@
+.hall-heading-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.hall-fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+.hall-fieldset:disabled input, .hall-fieldset:disabled select { opacity: .55; }
+.hall-preview { margin-top: 22px; border-top: 1px solid var(--ad-border); padding-top: 18px; min-width: 0; }
+.hall-preview-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.hall-preview-heading h3 { font-size: 18px; margin: 0; font-weight: 500; }
+.hall-preview-heading strong { color: var(--ad-gold); font-size: 13px; font-weight: 600; }
+.hall-preview-scroll { width: 100%; max-height: 450px; overflow: auto; border: 1px solid var(--ad-border); border-radius: 6px; background: #100d0d; padding: 15px; box-sizing: border-box; overscroll-behavior: contain; }
+.hall-preview-inner { width: max-content; min-width: 100%; margin: auto; }
+.hall-screen { background: #d4af3723; color: #e8c65b; border: 1px solid #d4af3770; font-size: 10px; letter-spacing: 2px; text-align: center; padding: 9px; margin: 0 auto 24px; border-radius: 4px 4px 14px 14px; }
+.hall-seat-map { display: grid; width: max-content; margin: auto; gap: 5px; }
+.hall-seat-row { display: flex; gap: 5px; align-items: center; }
+.hall-row-label { display: inline-flex; width: 26px; justify-content: center; font-size: 11px; color: var(--ad-muted); flex-shrink: 0; }
+.hall-seat { display: inline-grid; place-items: center; width: 30px; height: 28px; border: 1px solid #8e734080; border-radius: 6px 6px 3px 3px; background: #382b26; font-size: 10px; color: #f5e9d2; flex-shrink: 0; }
+.hall-list { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%,240px),1fr)); gap: 15px; }
+.hall-card { padding: 18px; display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
+.hall-card-top { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+.hall-card-top svg { color: var(--ad-gold); }
+.hall-kind { color: var(--ad-gold); font-size: 11px; margin: 4px 0 0; }
+.hall-card h3 { margin: 0 0 8px; font-size: 21px; font-weight: 500; overflow-wrap: anywhere; }
+.hall-card dl { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; margin: 0 0 12px; }
+.hall-card dt { color: var(--ad-muted); font-size: 11px; margin-bottom: 5px; }
+.hall-card dd { margin: 0; font-size: 17px; color: var(--ad-text); overflow-wrap: anywhere; }
+.hall-card .admin-button { margin-top: auto; }
+.hall-preview-scroll:focus-visible { outline: 2px solid var(--ad-gold); outline-offset: 2px; }
+.hall-form { scroll-margin-top: 85px; }
+@media(max-width:520px) { .hall-heading-actions { width: 100%; } .hall-heading-actions .admin-button { flex: 1; } .hall-preview-scroll { padding: 10px; max-height: 350px; } }
+
+.hall-preview-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin: 10px 0; }
+.hall-preview-nav > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.hall-preview-nav .admin-button { font-size: 11px; min-height: 44px; padding: 8px 10px; }
+.hall-seat { width: auto; min-width: 30px; padding: 0 4px; }
+.hall-row-label { width: auto; min-width: 33px; padding: 0 3px; }
+.hall-card dd { overflow-wrap: anywhere; }
+@media(max-width:520px) { .hall-preview-nav > div { width: 100%; } .hall-preview-nav .admin-button { flex: 1; } }

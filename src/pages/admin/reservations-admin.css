@@ -1,0 +1,30 @@
+.admin-reservation-page { min-width: 0; }
+.ar-stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-bottom: 24px; }
+.ar-stat { text-align: left; background: var(--ad-panel); color: var(--ad-text); border: 1px solid var(--ad-border); border-radius: 7px; padding: 17px; min-width: 0; cursor: pointer; font: inherit; display: grid; gap: 8px; }
+.ar-stat span { color: var(--ad-muted); font-size: 12px; overflow-wrap: anywhere; }
+.ar-stat strong { font-size: clamp(24px,3vw,34px); font-weight: 500; color: var(--ad-text); overflow-wrap: anywhere; }
+.ar-stat[aria-pressed=true], .ar-stat:hover:not(:disabled) { border-color: var(--ad-gold); background: #d4af3712; }
+.ar-stat:disabled { cursor: not-allowed; }
+.ar-tools .admin-room-tools { margin-bottom: 10px; }
+.ar-tools .admin-small { margin-bottom: 0; }
+.ar-list { display: grid; gap: 15px; }
+.ar-card { margin: 0; }
+.ar-card-heading { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: flex-start; }
+.ar-card-heading h2, .ar-confirm h2 { margin: 0 0 6px; font-size: clamp(18px,2vw,22px); font-weight: 500; overflow-wrap: anywhere; }
+.ar-card-heading p, .ar-confirm p { margin: 0 0 8px; color: var(--ad-muted); font-size: 13px; line-height: 1.55; overflow-wrap: anywhere; }
+.ar-status { border: 1px solid #d4af3750; color: #f0d18d; background: #d4af370b; font-size: 11px; padding: 6px 9px; border-radius: 4px; flex-shrink: 0; }
+.ar-status-confirmed, .ar-status-checked_in { color: #b7eccb; background: #24462d; border-color: #477d55; }
+.ar-status-checked_out { color: #bdc9e8; background: #29354c; border-color: #596b91; }
+.ar-status-cancelled, .ar-status-rejected { color: #f1acac; background: #3a1717; border-color: #a74747; }
+.ar-details { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px 18px; margin: 18px 0; }
+.ar-details > div { min-width: 0; }
+.ar-details dt { font-size: 11px; color: var(--ad-muted); margin-bottom: 6px; }
+.ar-details dd { font-size: 14px; line-height: 1.45; margin: 0; overflow-wrap: anywhere; }
+.ar-details .ar-money { color: var(--ad-gold); font-weight: 600; }
+.ar-reference { color: var(--ad-muted); font-size: 11px; overflow-wrap: anywhere; margin: 10px 0; }
+.ar-actions { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; border-top: 1px solid var(--ad-border); padding-top: 13px; margin-top: 15px; }
+.ar-confirm { border-color: var(--ad-gold); position: relative; }
+.ar-pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; color: var(--ad-muted); font-size: 13px; margin-top: 20px; }
+.ar-stat:focus-visible, .ar-actions button:focus-visible { outline: 2px solid var(--ad-gold); outline-offset: 2px; }
+@media(max-width:650px) { .ar-stats { grid-template-columns: repeat(2,minmax(0,1fr)); } .ar-details { grid-template-columns: repeat(2,minmax(0,1fr)); } .ar-actions .admin-button { flex: 1 1 115px; } }
+@media(max-width:360px) { .ar-card-heading { flex-direction: column; } .ar-stat { padding: 12px; } }

@@ -1,0 +1,10 @@
+@media(min-width:1181px) {
+  .hotel-navbar .navbar-links { gap:clamp(8px,1vw,18px); }
+}
+@media(max-width:1180px) {
+  .hotel-navbar { position:sticky; top:0; z-index:30; }
+  .hotel-navbar .mobile-menu-button { display:inline-flex; align-items:center; justify-content:center; }
+  .hotel-navbar .navbar-links { display:none; position:absolute; top:100%; left:0; right:0; width:100%; box-sizing:border-box; flex-direction:column; align-items:stretch; gap:8px; padding:18px; background:#161012; border-bottom:1px solid #d4af3755; max-height:calc(100dvh - 90px); overflow:auto; }
+  .hotel-navbar .navbar-links.menu-open { display:flex; }
+  .hotel-navbar .navbar-links .navbar-link,.hotel-navbar .navbar-links .navbar-book-button,.hotel-navbar .navbar-links .auth-navbar-signout { min-height:44px; display:flex; align-items:center; justify-content:center; }
+}
